@@ -54,3 +54,4 @@ public class ProductService {
         return summaries;
     }
 }
+//passed

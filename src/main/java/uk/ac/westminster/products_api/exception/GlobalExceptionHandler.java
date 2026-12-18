@@ -15,3 +15,4 @@ public class GlobalExceptionHandler {
                 .body(body);
     }
 }
+//passed

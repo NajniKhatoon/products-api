@@ -1,5 +1,6 @@
 package uk.ac.westminster.products_api;
 
+import io.swagger.v3.oas.annotations.Operation;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -18,15 +19,15 @@ import java.time.LocalDate;
 @RestController
 public class HelloController {
 
-    @GetMapping("/hello")
+    @GetMapping("/hello") @Operation(summary = "Get a hello message")
     public String hello(){
         return "Hello from Spring Boots!";
     }
 
-    @GetMapping("/goodbye")
+    @GetMapping("/goodbye") @Operation(summary = "Get a goodbye message")
     public String goodbye() { return "Goodbye from Spring Boot!";}
 
-    @GetMapping("/status")
+    @GetMapping("/status") @Operation(summary = "Get a message with local date")
     public String status(){
         return "API running -" + LocalDate.now().toString();
     }
